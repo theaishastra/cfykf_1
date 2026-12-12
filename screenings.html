@@ -335,22 +335,93 @@
   
 </section>
 
+
 <section class="bg-paper">
   <div class="container">
-    <div class="two-col reveal">
-      <div>
-        <div class="eyebrow">Recent camp footage</div>
-        <h2 style="font-size:clamp(24px,3vw,32px);color:var(--teal-900);">See a screening camp in action</h2>
-        <p style="margin-top:14px;color:var(--ink-500);">A short clip from one of our most recent community screening drives.</p>
+
+    <div class="two-col reveal"
+      style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+        align-items: center;
+        gap: clamp(28px, 5vw, 64px);
+        padding-top: clamp(40px, 6vw, 80px);
+        padding-bottom: clamp(40px, 6vw, 80px);
+      ">
+
+      <!-- Left: Content -->
+      <div style="
+        width: 100%;
+        max-width: 540px;
+        margin: 0 auto;
+      ">
+
+        <div class="eyebrow">
+          Recent camp footage
+        </div>
+
+        <h2 style="
+          font-size: clamp(24px, 3vw, 32px);
+          line-height: 1.25;
+          color: var(--teal-900);
+          margin-top: 14px;
+          margin-bottom: 0;
+        ">
+          See a screening camp in action
+        </h2>
+
+        <p style="
+          margin-top: 14px;
+          margin-bottom: 0;
+          color: var(--ink-500);
+          font-size: 16px;
+          line-height: 1.7;
+        ">
+          A short clip from one of our most recent community screening drives.
+        </p>
+
       </div>
-      <div class="photo-card" style="overflow:hidden;">
-        <video controls preload="metadata" style="width:100%;display:block;border-radius:var(--radius-md);">
+
+      <!-- Right: Video -->
+      <div class="photo-card"
+        style="
+          width: 100%;
+          max-width: 640px;
+          margin: 0 auto;
+          overflow: hidden;
+          border-radius: var(--radius-md);
+          background: #111;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        ">
+
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          style="
+            display: block;
+            width: 100%;
+            max-height: 480px;
+            height: auto;
+            object-fit: contain;
+            border-radius: var(--radius-md);
+          ">
+
           <source src="assets/video/camp-highlight.mp4" type="video/mp4">
+
+          Your browser does not support HTML video.
+
         </video>
+
       </div>
+
     </div>
+
   </div>
 </section>
+
 
 <section class="bg-tint" id="research">
   <div class="container">
